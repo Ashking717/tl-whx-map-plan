@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>WHX Dubai 2027 · Stand locator | AI HUB • Techno Lab</title>
+<meta name="theme-color" content="#123449"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Interactive 3D map of Dubai Exhibition Centre and Dubai World Trade Centre. Search WHX Dubai 2027 companies, stands and halls."><link rel="icon" href="mark.svg"><link rel="stylesheet" href="map-dda2eafa43.css"><noscript><meta http-equiv="refresh" content="0;url=guide.html"></noscript><script defer src="venues-f4db380e55.js"></script></head>
+<body class="printMap"><article id="paperGuide" class="loading" role="status"><img width="48" height="48" src="mark.svg" alt=""><strong>WHX Dubai 2027</strong><a href="guide.html">Open stand guide</a></article>
+<header>
+ <div class="brand"><svg viewBox="0 0 44 44" fill="none"><path d="m2 27 20 11 20-11v6L22 44 2 33z" fill="currentColor"/><path d="m2 17 20 11 20-11v6L22 34 2 23z" fill="#15ab9d"/><path d="M2 13 22 2l20 11-20 11z" fill="currentColor"/><path d="m22 7 11 6-11 6-11-6z" fill="#32bdaa"/></svg><div>WHX Dubai 2027<small>AI HUB <b>•</b> Techno Lab</small></div></div>
+ <nav class="switch" aria-label="Venue"><button id="DEC" aria-pressed="true">DEC</button><button id="DWTC" aria-pressed="false">DWTC</button></nav>
+ <button id="tourGo" type="button"><span data-icon="play"></span><span>Play tour</span></button><div class="tools"><div class="search"><span data-icon="search"></span><input type="text" placeholder="Company or stand" aria-label="Find a company, stand or hall at either venue" id="search" enterkeyhint="search" autocorrect="off" autocapitalize="none" autocomplete="off" spellcheck="false"><button id="delQuery" aria-label="Clear search" hidden data-icon="close"></button><div id="results" hidden></div></div><button id="about" data-icon="info" title="Map guide and sources" aria-label="Map guide and sources"></button></div>
+ <span class="printOnly">VENUE GUIDE <b> / </b> 25–28 JANUARY 2027</span>
+</header>
+<main>
+ <div id="stage" aria-label="3D venue map. Drag to rotate, hold Shift and drag to pan, or use the map controls."></div><img id="fallback" alt="Overview of the selected venue" hidden><div id="wash"></div>
+ <div id="overlay"></div><div id="markers"></div>
+<div id="tourHeading" hidden aria-live="polite">
+ <div class="kicker" id="tourSite"></div>
+ <h2 id="tourName"></h2>
+ 
+</div>
+<nav id="player" aria-label="Guided tour" hidden>
+ <div id="ticks"></div>
+ <div class="playrow">
+  <button id="prev" title="Previous stop" data-icon="prev" aria-label="Previous stop"></button>
+  <button id="toggle" aria-label="Pause tour"></button>
+  <button id="next" title="Next stop" data-icon="next" aria-label="Next stop"></button>
+  <span id="fraction"></span>
+  <button id="rate" title="Playback speed" aria-label="Playback speed">1×</button>
+  <button id="quit" title="Exit tour" data-icon="close" aria-label="Exit tour"></button>
+ </div>
+</nav>
+ <div id="title"><div class="kicker" id="where"></div><button id="backVenue" aria-label="Back to venue"></button><h1 id="heading"></h1><button id="hallList">Halls</button><button id="showStands">Stand list</button><p id="layoutNote"></p>
+<nav id="refNav" aria-label="Refined companies"><button id="browse"><span data-icon="group"></span>Companies <b>1,815</b></button><button id="stars">A+ &amp; A <b>13</b></button><button id="meet">Meetings <b>40</b></button></nav></div>
+ <nav id="controls" aria-label="Map controls">
+  <div class="cluster"><button id="home" data-icon="home" aria-label="Reset view" title="Reset view"></button><button id="plan" title="Top view" aria-label="Top view">2D</button><button id="labels" data-icon="label" aria-label="Show labels" title="Show or hide labels" aria-pressed="true"></button></div>
+  <div class="cluster"><button id="rotate" data-icon="orbit" aria-label="Orbit view" title="Orbit view" aria-pressed="false"></button><button id="fullscreen" data-icon="expand" aria-label="Full screen" title="Full screen"></button></div>
+  <div class="cluster"><button id="plus" data-icon="plus" title="Zoom in" aria-label="Zoom in"></button><button id="minus" data-icon="minus" title="Zoom out" aria-label="Zoom out"></button></div>
+ </nav>
+ <div id="mapBtns"><button id="layouts">Stand layouts</button><button id="visitStand">Source plan</button></div>
+ <div id="note">Illustrative map · Hall level</div>
+ <aside hidden><button id="sheetGrip" type="button" aria-label="Expand details"></button><div id="info" aria-live="polite"></div><div id="list"></div></aside>
+</main>
+<nav id="mobileNav" aria-label="Map navigation"></nav>
+
+<footer><strong id="footTitle">WHX zones</strong><div id="legend"></div><div class="printOnly foottext"><span id="explainer"></span><span>WHX 2027 floor plan &nbsp; • &nbsp; Venue plan &nbsp; &nbsp; | &nbsp; &nbsp; Approximate hall and zone locations &nbsp; • &nbsp; Not to scale</span></div></footer>
+<dialog id="guide"><button class="close" aria-label="Close guide" data-icon="close"></button>
+<h2>Stand verification</h2>
+<p>31 Dec 2026 · 1,815 companies</p>
+<div class="figures"><div><b>1,737</b>Matched</div><div><b>78</b>To check</div></div>
+<div class="keyline"><span><i style="background:#079587"></i>Matched</span><span><i style="background:#d78227"></i>Check assignment</span><span><i style="background:#154b87"></i>Selected</span><span><i style="background:#91adba"></i>Other space</span></div>
+<p>23 stand codes differ, 42 tenants need confirmation and 13 outlines are missing.</p>
+<button id="review" class="action3d">Review 78 companies</button><h3>Drawing sources</h3>
+<p><a href="https://www.expocad.com/host/fx/informa/wd27/exfx.html">DEC · Informa EXPOCAD</a> · <a href="https://www.expocad.com/host/fx/informa/wld27/exfx.html">DWTC · Informa EXPOCAD</a> · <a href="https://www.worldhealthexpo.com/events/healthcare/dubai/attend/exhibitor-list/">WHX directory</a></p>
+<p>Stand outlines follow event drawings. Buildings and booth designs are illustrative. The 18 WHX Tech matches use the printed stand code and the WHX profile.</p>
+<details class="extraRefs"><summary>Venue and pavilion references</summary>
+<p><a data-site="DEC" href="https://www.worldhealthexpo.com/media/cda43f19/WHX-DXB-DEC-FLOOR-PLAN-2027-23D-691a4d4d32c140e173de9ad8b3413472.pdf">DEC event plan</a> &nbsp;·&nbsp; <a data-site="DWTC" href="https://www.worldhealthexpo.com/media/cda43f19/WHX-DXB-DWTC-FLOOR-PLAN-2027-23D-e61384d7b0dad9a418af9e9668b92f81.pdf">DWTC event plan</a> &nbsp;·&nbsp; <a href="https://www.worldhealthexpo.com/events/healthcare/dubai/exhibit/floorplan-find-your-place-at-whx-dubai/">Latest WHX plans</a></p>
+<p>DEC <a href="https://media.dubaiexhibitioncentre.com/DEC-South-Halls-Factsheet-2026.pdf">South halls</a> and <a href="https://media.dubaiexhibitioncentre.com/DEC-North-Halls-Factsheet-2026.pdf">North halls</a> &nbsp;·&nbsp; <a href="https://media.dwtc.com/POD-Map-DWTC-EN-2026.pdf#page=2">DWTC venue map</a> &nbsp;·&nbsp; <a href="https://www.worldhealthexpo.com/media/b54bc052/whxl26-dubai-floorplan-0aeae1c27024ff757ec114b6560afa7c.pdf">2026 hall numbering</a></p>
+<p>DWTC <a href="https://media.dwtc.com/Exhibition-Halls-2026.pdf">Halls 1–8</a> · <a href="https://media.dwtc.com/Sheikh-Saeed-Halls-2026.pdf">Sheikh Saeed and Arena</a> · <a href="https://media.dwtc.com/Al-Multaqua-Ballroom-2026.pdf">Ballroom</a></p><p><a href="https://www.dubaiexhibitioncentre.com/en/venue-guide">DEC venue guide</a> · <a href="https://na.traxon-ecue.com/wp-content/uploads/sites/8/2024/12/COEX-Expo-2020_Case_Study.pdf">Arrival canopy photos</a> · <a href="https://www.ghorfa.de/wp-content/uploads/AIM-Brochure-2017.pdf#page=15">DWTC entrance photo (2017)</a></p><p><a href="https://beautysky.ae/projects/al-fahim-whx-labs-2026">2026 stand design reference</a> · <a href="https://www.youtube.com/watch?v=EBpju1IwdRo">2026 booth footage</a></p><h3>Video references</h3><p><a href="https://www.youtube.com/watch?v=p8YFPTbXL_E">Design of Dubai Exhibition Centre</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/watch?v=KYEarE5X5-M">WHX Labs highlights</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/watch?v=rZcjdk4Wbl4">One Central walking tour</a></p>
+</details></dialog>
+<dialog id="compare"><button class="close" aria-label="Close source plan" data-icon="close"></button>
+<div id="plateType" class="kicker"></div><h2 id="plateTitle"></h2>
+<div id="scroller"><div id="artwork"><img id="orig" alt="Published source drawing"><span id="target" hidden></span></div></div>
+<div id="plateBar"><button id="alternate">Venue layout</button><button id="photoMinus" aria-label="Zoom out">−</button><button id="photoFit">Fit</button><button id="photoPlus" aria-label="Zoom in">+</button><a id="fullLink" href="#" target="_blank" rel="noopener">Open original ↗</a></div>
+</dialog><dialog id="mobileMenu" aria-labelledby="mobileMenuTitle"><div class="menuTop"><div id="mobileMenuSite" class="kicker"></div><h2 id="mobileMenuTitle"></h2><button type="button" class="close" aria-label="Close menu" data-icon="close"></button></div><div id="mobileOptions"></div></dialog>
+<dialog id="booth" aria-label="3D stand preview"><div id="boothStage"></div>
+<div id="boothCard"><div class="kicker" id="boothId"></div><h2 id="boothName"></h2><div id="boothSize"></div></div>
+<button class="close" data-icon="close" aria-label="Close stand preview"></button>
+<div id="boothBottom"><strong>Illustrative booth · Published footprint</strong>
+<div><button id="eye">Aisle view</button><button id="above">Overhead</button><button id="orbitBtn">Orbit</button><button id="zoomLess" aria-label="Zoom out">−</button><button id="zoomMore" aria-label="Zoom in">+</button></div></div>
+</dialog>
+<!--
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+–––––––––––––––––––––––––––––-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+–––––––––––––––––––––––––––––-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting – in part or in whole – any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+–––––––––––––––––––––––––––––-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+–––––––––––––––––––––––––––––-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting – in part or in whole – any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
+</body></html>
